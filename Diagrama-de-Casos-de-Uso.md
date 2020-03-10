@@ -51,3 +51,7 @@
 6. Gerente
 
    6.1. Visualizar relatórios de análise de desempenho (fábricas e funcionários)
+
+# Diagrama
+
+TODO: colocar foto aqui
