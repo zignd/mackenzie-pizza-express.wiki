@@ -54,4 +54,4 @@
 
 # Diagrama
 
-TODO: colocar foto aqui
+![Diagram de Casos de Uso](https://i.imgur.com/fp6zEi0.jpg)
