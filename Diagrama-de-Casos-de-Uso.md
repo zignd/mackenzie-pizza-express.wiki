@@ -1,4 +1,4 @@
-# Dicionário de dados
+# Dicionário
 
 1. Gerente: Manutenção das franquias, do cardápio e das mercadorias.
 
