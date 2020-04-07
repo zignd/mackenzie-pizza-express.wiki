@@ -9,3 +9,5 @@
 5) Revise o diagrama de classes de domínio com relação ao levantamento
 
 6) Elabore um dicionário de dados que descreva resumidamente a identidade conceitual de cada classe
+
+![a...](https://i.imgur.com/SlFwsjY.png)
