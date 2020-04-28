@@ -6,6 +6,10 @@
 
 3. Franquia: Operações em pedidos.
 
+4. Entregador: Realiza a entrega dos pedidos e atualiza no sistema.
+
+5. Sistema Financeiro: Recebe registros de pagamentos
+
 # Diagrama
 
-![bah](https://i.imgur.com/gJPguas.jpg)
+![bah](https://i.imgur.com/MPweqI2.png)
