@@ -12,4 +12,4 @@
 
 # Diagrama
 
-![bah](https://i.imgur.com/MPweqI2.png)
+![a...](https://i.imgur.com/MPweqI2.png)
