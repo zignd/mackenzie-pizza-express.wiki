@@ -1,6 +1,6 @@
 # Diagrama de Classes
 
-![a...](https://i.imgur.com/GYvDtKL.png)
+![a...](https://i.imgur.com/UofH7Zu.png)
 
 # Dicionário de Dados
 
@@ -8,7 +8,7 @@
 
 **Cliente**: representa um cliente dentro do sistema, agrupa as informações necessárias para associar um pedido a um cliente e para realizar a entrega.
 
-**Filial**: representa uma filial da pizzaria, agrupa informações importantes para a identificação da melhor filial para preparar e entregar o pedido.
+**Franquia**: representa uma franquia da pizzaria, agrupa informações importantes para a identificação da melhor franquia para preparar e entregar o pedido.
 
 **ItemPedido**: representa um item em um pedido, um pedido pode ser composto de pizzas, sobremesas e bebidas, é nessa classe que iremos referenciar qual o item e sua quantidade, além também de calcular seu valor.
 
