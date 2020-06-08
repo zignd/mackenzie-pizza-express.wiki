@@ -1,15 +1,11 @@
-# Dicionário
+# Diagrama de Casos de Uso
 
-1. Gerente: Manutenção das franquias, do cardápio e das mercadorias.
+![Diagrama de Casos de Uso](https://i.imgur.com/aWtIJ70.png)
 
-2. Atendente, Cliente, Encomendador: Operações em pedidos no perfil do cliente.
+# Dicionário de Dados
 
-3. Franquia: Operações em pedidos.
+1. Gerente: Manutenção da franquia, de cardápio e de produto.
 
-4. Entregador: Realiza a entrega dos pedidos e atualiza no sistema.
+2. Cliente, Atendente, Encomendador: Operações relacionadas a pedidos e ao seu perfil.
 
-5. Sistema Financeiro: Recebe registros de pagamentos
-
-# Diagrama
-
-![a...](https://i.imgur.com/MPweqI2.png)
+3. Franquia: Recebe pedido para ser preparado e realiza entrega.
