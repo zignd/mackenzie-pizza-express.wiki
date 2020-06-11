@@ -1,2 +1,2 @@
-[Inclusão de Pedido](https://github.com/zignd/mackenzie-pizza-express/wiki) Igor Hipólito Vieira
-[Entrega Pedido](https://github.com/zignd/mackenzie-pizza-express/wiki) Salomon Asher Motoryn
+* [Para o caso de uso "Inclusão de Pedido"](https://github.com/zignd/mackenzie-pizza-express/wiki) (Igor Hipólito Vieira)
+* [Para o caso de uso "Entrega Pedido"](https://github.com/zignd/mackenzie-pizza-express/wiki) (Salomon Asher Motoryn)
