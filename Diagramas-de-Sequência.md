@@ -9,4 +9,4 @@ _por Igor Hipólito Vieira_
 ## Caso de uso "Entrega Pedido"
 _por Salomon Asher Motoryn_
 
-![Caso de uso "Entrega Pedido"](https://i.imgur.com/TYjJjVt.jpg)
+![Caso de uso "Entrega Pedido"](https://i.imgur.com/oRdBt8E.jpg)
