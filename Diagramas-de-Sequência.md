@@ -10,3 +10,5 @@ _por Igor Hipólito Vieira_
 _por Salomon Asher Motoryn_
 
 ![Caso de uso "Entrega Pedido"](https://i.imgur.com/zvzCI9T.jpg)
+
+![Caso de uso "Entrega Pedido"](https://i.imgur.com/P5R0CAl.jpg)
