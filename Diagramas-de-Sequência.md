@@ -11,4 +11,4 @@ _por Salomon Asher Motoryn_
 
 ![Caso de uso "Entrega Pedido"](https://i.imgur.com/zvzCI9T.jpg)
 
-![Caso de uso "Entrega Pedido"](https://i.imgur.com/cYMYaNr.jpg)
+![Caso de uso "Entrega Pedido"](https://i.imgur.com/iCaBftf.jpg)
