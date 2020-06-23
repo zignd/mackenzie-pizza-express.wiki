@@ -25,3 +25,7 @@
 **Sobremesa**: representa uma sobremesa oferecida pela pizzaria, é implementada herdando de Item e possui a informação adicional de tamanho.
 
 **Bebida**: representa uma bebida, é implementado herdando de Item, e pode ter tamanhos diferentes, no caso representado pelo atributo litros.
+
+**Entrega**: representa uma entrega relacionada a um pedido. Contém informações que ajudam a manter o controle de status, quem é o entregador e por quem o entregador deverá chamar para entregar o pedido.
+
+**Endereço**: representa um endereço completo, é utilizado pela Entrega e pelo Cliente.
