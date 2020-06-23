@@ -1,6 +1,6 @@
 # Diagrama de Classes
 
-![a...](https://i.imgur.com/f4NXMlk.png)
+![a...](https://i.imgur.com/DxwvddP.png)
 
 # Dicionário de Dados
 
